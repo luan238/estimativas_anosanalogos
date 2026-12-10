@@ -1,0 +1,838 @@
+pais,regiao,cultura,ano_colheita,rendimento,unidade,fonte
+Brasil,Brasil,Soja,2005,2.23,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2006,2.379,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2007,2.813,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2008,2.816,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2009,2.636,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2010,2.947,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2011,3.121,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2012,2.637,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2013,2.928,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2014,2.866,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2015,3.029,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2016,2.905,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2017,3.378,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2018,3.39,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2019,3.185,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2020,3.275,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2021,3.445,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2022,2.955,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2023,3.425,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2024,3.147,t/ha,IBGE/PAM
+Brasil,Brasil,Soja,2025,3.47,t/ha,IBGE/PAM
+Brasil,MT,Soja,2005,2.908,t/ha,IBGE/PAM
+Brasil,MT,Soja,2006,2.683,t/ha,IBGE/PAM
+Brasil,MT,Soja,2007,3.009,t/ha,IBGE/PAM
+Brasil,MT,Soja,2008,3.145,t/ha,IBGE/PAM
+Brasil,MT,Soja,2009,3.08,t/ha,IBGE/PAM
+Brasil,MT,Soja,2010,3.017,t/ha,IBGE/PAM
+Brasil,MT,Soja,2011,3.223,t/ha,IBGE/PAM
+Brasil,MT,Soja,2012,3.129,t/ha,IBGE/PAM
+Brasil,MT,Soja,2013,2.959,t/ha,IBGE/PAM
+Brasil,MT,Soja,2014,3.076,t/ha,IBGE/PAM
+Brasil,MT,Soja,2015,3.106,t/ha,IBGE/PAM
+Brasil,MT,Soja,2016,2.887,t/ha,IBGE/PAM
+Brasil,MT,Soja,2017,3.29,t/ha,IBGE/PAM
+Brasil,MT,Soja,2018,3.349,t/ha,IBGE/PAM
+Brasil,MT,Soja,2019,3.316,t/ha,IBGE/PAM
+Brasil,MT,Soja,2020,3.511,t/ha,IBGE/PAM
+Brasil,MT,Soja,2021,3.381,t/ha,IBGE/PAM
+Brasil,MT,Soja,2022,3.481,t/ha,IBGE/PAM
+Brasil,MT,Soja,2023,3.708,t/ha,IBGE/PAM
+Brasil,MT,Soja,2024,3.109,t/ha,IBGE/PAM
+Brasil,MT,Soja,2025,3.923,t/ha,IBGE/PAM
+Brasil,PR,Soja,2005,2.284,t/ha,IBGE/PAM
+Brasil,PR,Soja,2006,2.381,t/ha,IBGE/PAM
+Brasil,PR,Soja,2007,2.963,t/ha,IBGE/PAM
+Brasil,PR,Soja,2008,2.973,t/ha,IBGE/PAM
+Brasil,PR,Soja,2009,2.307,t/ha,IBGE/PAM
+Brasil,PR,Soja,2010,3.145,t/ha,IBGE/PAM
+Brasil,PR,Soja,2011,3.393,t/ha,IBGE/PAM
+Brasil,PR,Soja,2012,2.454,t/ha,IBGE/PAM
+Brasil,PR,Soja,2013,3.347,t/ha,IBGE/PAM
+Brasil,PR,Soja,2014,2.976,t/ha,IBGE/PAM
+Brasil,PR,Soja,2015,3.288,t/ha,IBGE/PAM
+Brasil,PR,Soja,2016,3.141,t/ha,IBGE/PAM
+Brasil,PR,Soja,2017,3.663,t/ha,IBGE/PAM
+Brasil,PR,Soja,2018,3.54,t/ha,IBGE/PAM
+Brasil,PR,Soja,2019,3.024,t/ha,IBGE/PAM
+Brasil,PR,Soja,2020,3.772,t/ha,IBGE/PAM
+Brasil,PR,Soja,2021,3.48,t/ha,IBGE/PAM
+Brasil,PR,Soja,2022,2.38,t/ha,IBGE/PAM
+Brasil,PR,Soja,2023,3.741,t/ha,IBGE/PAM
+Brasil,PR,Soja,2024,3.24,t/ha,IBGE/PAM
+Brasil,PR,Soja,2025,3.646,t/ha,IBGE/PAM
+Brasil,RS,Soja,2005,0.654,t/ha,IBGE/PAM
+Brasil,RS,Soja,2006,1.956,t/ha,IBGE/PAM
+Brasil,RS,Soja,2007,2.552,t/ha,IBGE/PAM
+Brasil,RS,Soja,2008,2.019,t/ha,IBGE/PAM
+Brasil,RS,Soja,2009,2.099,t/ha,IBGE/PAM
+Brasil,RS,Soja,2010,2.611,t/ha,IBGE/PAM
+Brasil,RS,Soja,2011,2.876,t/ha,IBGE/PAM
+Brasil,RS,Soja,2012,1.43,t/ha,IBGE/PAM
+Brasil,RS,Soja,2013,2.698,t/ha,IBGE/PAM
+Brasil,RS,Soja,2014,2.615,t/ha,IBGE/PAM
+Brasil,RS,Soja,2015,2.983,t/ha,IBGE/PAM
+Brasil,RS,Soja,2016,2.982,t/ha,IBGE/PAM
+Brasil,RS,Soja,2017,3.385,t/ha,IBGE/PAM
+Brasil,RS,Soja,2018,3.104,t/ha,IBGE/PAM
+Brasil,RS,Soja,2019,3.179,t/ha,IBGE/PAM
+Brasil,RS,Soja,2020,1.886,t/ha,IBGE/PAM
+Brasil,RS,Soja,2021,3.343,t/ha,IBGE/PAM
+Brasil,RS,Soja,2022,1.508,t/ha,IBGE/PAM
+Brasil,RS,Soja,2023,1.912,t/ha,IBGE/PAM
+Brasil,RS,Soja,2024,2.806,t/ha,IBGE/PAM
+Brasil,RS,Soja,2025,2.012,t/ha,IBGE/PAM
+Brasil,GO,Soja,2005,2.622,t/ha,IBGE/PAM
+Brasil,GO,Soja,2006,2.414,t/ha,IBGE/PAM
+Brasil,GO,Soja,2007,2.738,t/ha,IBGE/PAM
+Brasil,GO,Soja,2008,3.029,t/ha,IBGE/PAM
+Brasil,GO,Soja,2009,2.94,t/ha,IBGE/PAM
+Brasil,GO,Soja,2010,2.965,t/ha,IBGE/PAM
+Brasil,GO,Soja,2011,3.009,t/ha,IBGE/PAM
+Brasil,GO,Soja,2012,3.146,t/ha,IBGE/PAM
+Brasil,GO,Soja,2013,3.024,t/ha,IBGE/PAM
+Brasil,GO,Soja,2014,2.814,t/ha,IBGE/PAM
+Brasil,GO,Soja,2015,2.64,t/ha,IBGE/PAM
+Brasil,GO,Soja,2016,3.093,t/ha,IBGE/PAM
+Brasil,GO,Soja,2017,3.414,t/ha,IBGE/PAM
+Brasil,GO,Soja,2018,3.462,t/ha,IBGE/PAM
+Brasil,GO,Soja,2019,3.258,t/ha,IBGE/PAM
+Brasil,GO,Soja,2020,3.592,t/ha,IBGE/PAM
+Brasil,GO,Soja,2021,3.542,t/ha,IBGE/PAM
+Brasil,GO,Soja,2022,3.691,t/ha,IBGE/PAM
+Brasil,GO,Soja,2023,3.816,t/ha,IBGE/PAM
+Brasil,GO,Soja,2024,3.436,t/ha,IBGE/PAM
+Brasil,GO,Soja,2025,3.968,t/ha,IBGE/PAM
+Brasil,MS,Soja,2005,1.836,t/ha,IBGE/PAM
+Brasil,MS,Soja,2006,2.181,t/ha,IBGE/PAM
+Brasil,MS,Soja,2007,2.82,t/ha,IBGE/PAM
+Brasil,MS,Soja,2008,2.639,t/ha,IBGE/PAM
+Brasil,MS,Soja,2009,2.367,t/ha,IBGE/PAM
+Brasil,MS,Soja,2010,3.082,t/ha,IBGE/PAM
+Brasil,MS,Soja,2011,2.923,t/ha,IBGE/PAM
+Brasil,MS,Soja,2012,2.534,t/ha,IBGE/PAM
+Brasil,MS,Soja,2013,2.909,t/ha,IBGE/PAM
+Brasil,MS,Soja,2014,2.938,t/ha,IBGE/PAM
+Brasil,MS,Soja,2015,3.108,t/ha,IBGE/PAM
+Brasil,MS,Soja,2016,3.062,t/ha,IBGE/PAM
+Brasil,MS,Soja,2017,3.473,t/ha,IBGE/PAM
+Brasil,MS,Soja,2018,3.638,t/ha,IBGE/PAM
+Brasil,MS,Soja,2019,3.018,t/ha,IBGE/PAM
+Brasil,MS,Soja,2020,3.504,t/ha,IBGE/PAM
+Brasil,MS,Soja,2021,3.622,t/ha,IBGE/PAM
+Brasil,MS,Soja,2022,2.337,t/ha,IBGE/PAM
+Brasil,MS,Soja,2023,3.654,t/ha,IBGE/PAM
+Brasil,MS,Soja,2024,2.799,t/ha,IBGE/PAM
+Brasil,MS,Soja,2025,3.077,t/ha,IBGE/PAM
+Brasil,BA,Soja,2005,2.76,t/ha,IBGE/PAM
+Brasil,BA,Soja,2006,2.282,t/ha,IBGE/PAM
+Brasil,BA,Soja,2007,2.7,t/ha,IBGE/PAM
+Brasil,BA,Soja,2008,3.035,t/ha,IBGE/PAM
+Brasil,BA,Soja,2009,2.551,t/ha,IBGE/PAM
+Brasil,BA,Soja,2010,3.06,t/ha,IBGE/PAM
+Brasil,BA,Soja,2011,3.361,t/ha,IBGE/PAM
+Brasil,BA,Soja,2012,2.888,t/ha,IBGE/PAM
+Brasil,BA,Soja,2013,2.283,t/ha,IBGE/PAM
+Brasil,BA,Soja,2014,2.512,t/ha,IBGE/PAM
+Brasil,BA,Soja,2015,3.134,t/ha,IBGE/PAM
+Brasil,BA,Soja,2016,2.12,t/ha,IBGE/PAM
+Brasil,BA,Soja,2017,3.248,t/ha,IBGE/PAM
+Brasil,BA,Soja,2018,3.936,t/ha,IBGE/PAM
+Brasil,BA,Soja,2019,3.361,t/ha,IBGE/PAM
+Brasil,BA,Soja,2020,3.746,t/ha,IBGE/PAM
+Brasil,BA,Soja,2021,4.023,t/ha,IBGE/PAM
+Brasil,BA,Soja,2022,3.921,t/ha,IBGE/PAM
+Brasil,BA,Soja,2023,4.043,t/ha,IBGE/PAM
+Brasil,BA,Soja,2024,3.894,t/ha,IBGE/PAM
+Brasil,BA,Soja,2025,4.123,t/ha,IBGE/PAM
+Brasil,MG,Soja,2005,2.625,t/ha,IBGE/PAM
+Brasil,MG,Soja,2006,2.441,t/ha,IBGE/PAM
+Brasil,MG,Soja,2007,2.732,t/ha,IBGE/PAM
+Brasil,MG,Soja,2008,2.962,t/ha,IBGE/PAM
+Brasil,MG,Soja,2009,2.962,t/ha,IBGE/PAM
+Brasil,MG,Soja,2010,2.843,t/ha,IBGE/PAM
+Brasil,MG,Soja,2011,2.899,t/ha,IBGE/PAM
+Brasil,MG,Soja,2012,2.989,t/ha,IBGE/PAM
+Brasil,MG,Soja,2013,2.933,t/ha,IBGE/PAM
+Brasil,MG,Soja,2014,2.705,t/ha,IBGE/PAM
+Brasil,MG,Soja,2015,2.654,t/ha,IBGE/PAM
+Brasil,MG,Soja,2016,3.254,t/ha,IBGE/PAM
+Brasil,MG,Soja,2017,3.468,t/ha,IBGE/PAM
+Brasil,MG,Soja,2018,3.603,t/ha,IBGE/PAM
+Brasil,MG,Soja,2019,3.202,t/ha,IBGE/PAM
+Brasil,MG,Soja,2020,3.667,t/ha,IBGE/PAM
+Brasil,MG,Soja,2021,3.609,t/ha,IBGE/PAM
+Brasil,MG,Soja,2022,3.777,t/ha,IBGE/PAM
+Brasil,MG,Soja,2023,3.82,t/ha,IBGE/PAM
+Brasil,MG,Soja,2024,3.405,t/ha,IBGE/PAM
+Brasil,MG,Soja,2025,3.869,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2005,2.679,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2006,3.354,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2007,3.542,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2008,3.804,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2009,3.736,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2010,4.277,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2011,3.883,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2012,5.238,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2013,5.18,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2014,5.226,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2015,5.751,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2016,3.961,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2017,5.609,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2018,4.993,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2019,5.864,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2020,5.771,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2021,4.442,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2022,5.281,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2023,6.043,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2024,5.531,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 2ª safra,2025,6.5,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2005,3.323,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2006,3.978,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2007,3.957,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2008,4.239,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2009,4.965,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2010,4.07,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2011,4.016,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2012,5.697,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2013,5.911,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2014,5.413,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2015,5.978,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2016,4.086,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2017,6.253,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2018,5.923,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2019,6.272,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2020,6.331,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2021,5.516,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2022,5.974,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2023,6.771,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2024,6.708,t/ha,IBGE/PAM
+Brasil,MT,Milho 2ª safra,2025,7.501,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2005,2.807,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2006,3.765,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2007,3.896,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2008,3.855,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2009,3.36,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2010,4.99,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2011,3.898,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2012,4.862,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2013,4.844,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2014,5.465,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2015,5.91,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2016,4.892,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2017,5.496,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2018,4.732,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2019,5.89,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2020,5.234,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2021,3.102,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2022,4.803,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2023,5.834,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2024,5.091,t/ha,IBGE/PAM
+Brasil,PR,Milho 2ª safra,2025,6.178,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2005,3.414,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2006,4.358,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2007,4.012,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2008,4.878,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2009,4.736,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2010,5.018,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2011,5.404,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2012,6.12,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2013,5.691,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2014,6.247,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2015,6.769,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2016,3.582,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2017,5.763,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2018,5.678,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2019,7.088,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2020,6.68,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2021,5.502,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2022,5.333,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2023,6.482,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2024,5.871,t/ha,IBGE/PAM
+Brasil,GO,Milho 2ª safra,2025,6.572,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2005,2.183,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2006,3.313,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2007,3.141,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2008,3.506,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2009,2.238,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2010,4.169,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2011,3.6,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2012,5.115,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2013,4.828,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2014,5.126,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2015,5.754,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2016,3.549,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2017,5.299,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2018,3.872,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2019,5.005,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2020,5.394,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2021,2.722,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2022,5.375,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2023,5.591,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2024,3.559,t/ha,IBGE/PAM
+Brasil,MS,Milho 2ª safra,2025,6.125,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2005,3.165,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2006,3.393,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2007,3.888,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2008,4.227,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2009,3.608,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2010,4.349,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2011,4.46,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2012,4.76,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2013,5.358,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2014,5.098,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2015,5.157,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2016,4.949,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2017,5.64,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2018,5.376,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2019,5.527,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2020,5.486,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2021,5.255,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2022,4.983,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2023,5.469,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2024,5.04,t/ha,IBGE/PAM
+Brasil,Brasil,Milho 1ª safra,2025,5.876,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2005,1.538,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2006,3.227,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2007,4.378,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2008,3.811,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2009,3.175,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2010,4.905,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2011,5.25,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2012,3.133,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2013,5.398,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2014,5.831,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2015,6.509,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2016,6.406,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2017,7.298,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2018,6.539,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2019,7.519,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2020,5.676,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2021,5.656,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2022,3.877,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2023,4.855,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2024,5.641,t/ha,IBGE/PAM
+Brasil,RS,Milho 1ª safra,2025,7.359,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2005,5.041,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2006,5.231,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2007,6.601,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2008,6.988,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2009,4.827,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2010,7.559,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2011,7.869,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2012,6.934,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2013,8.16,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2014,8.253,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2015,8.414,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2016,8.025,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2017,9.427,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2018,8.763,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2019,8.693,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2020,9.828,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2021,8.424,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2022,7.118,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2023,9.772,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2024,8.732,t/ha,IBGE/PAM
+Brasil,PR,Milho 1ª safra,2025,10.372,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2005,2.913,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2006,3.227,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2007,3.653,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2008,3.744,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2009,3.569,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2010,3.555,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2011,3.609,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2012,3.596,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2013,3.621,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2014,3.751,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2015,3.88,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2016,3.477,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2017,4.141,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2018,4.31,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2019,4.236,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2020,4.329,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2021,4.171,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2022,3.84,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2023,4.385,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2024,4.283,t/ha,IBGE/PAM
+Brasil,Brasil,Algodão,2025,4.61,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2005,3.488,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2006,3.664,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2007,3.93,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2008,3.861,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2009,3.96,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2010,3.462,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2011,3.529,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2012,3.849,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2013,3.842,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2014,3.889,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2015,4.012,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2016,3.664,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2017,4.183,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2018,4.215,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2019,4.205,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2020,4.292,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2021,4.152,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2022,3.688,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2023,4.358,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2024,4.278,t/ha,IBGE/PAM
+Brasil,MT,Algodão,2025,4.684,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2005,3.195,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2006,3.347,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2007,3.726,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2008,3.767,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2009,3.167,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2010,3.687,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2011,3.8,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2012,3.171,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2013,3.141,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2014,3.413,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2015,3.599,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2016,3.192,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2017,4.121,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2018,4.671,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2019,4.515,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2020,4.664,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2021,4.322,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2022,4.183,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2023,4.649,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2024,4.386,t/ha,IBGE/PAM
+Brasil,BA,Algodão,2025,4.499,t/ha,IBGE/PAM
+EUA,EUA,Soja,2008,2.672,t/ha,USDA/PSD
+EUA,EUA,Soja,2009,2.959,t/ha,USDA/PSD
+EUA,EUA,Soja,2010,2.924,t/ha,USDA/PSD
+EUA,EUA,Soja,2011,2.823,t/ha,USDA/PSD
+EUA,EUA,Soja,2012,2.687,t/ha,USDA/PSD
+EUA,EUA,Soja,2013,2.962,t/ha,USDA/PSD
+EUA,EUA,Soja,2014,3.198,t/ha,USDA/PSD
+EUA,EUA,Soja,2015,3.231,t/ha,USDA/PSD
+EUA,EUA,Soja,2016,3.494,t/ha,USDA/PSD
+EUA,EUA,Soja,2017,3.313,t/ha,USDA/PSD
+EUA,EUA,Soja,2018,3.4,t/ha,USDA/PSD
+EUA,EUA,Soja,2019,3.188,t/ha,USDA/PSD
+EUA,EUA,Soja,2020,3.433,t/ha,USDA/PSD
+EUA,EUA,Soja,2021,3.479,t/ha,USDA/PSD
+EUA,EUA,Soja,2022,3.333,t/ha,USDA/PSD
+EUA,EUA,Soja,2023,3.402,t/ha,USDA/PSD
+EUA,EUA,Soja,2024,3.412,t/ha,USDA/PSD
+EUA,EUA,Soja,2025,3.563,t/ha,USDA/PSD
+EUA,EUA,Soja,2026,3.582,t/ha,USDA/PSD
+EUA,EUA,Milho,2008,9.621,t/ha,USDA/PSD
+EUA,EUA,Milho,2009,10.318,t/ha,USDA/PSD
+EUA,EUA,Milho,2010,9.576,t/ha,USDA/PSD
+EUA,EUA,Milho,2011,9.215,t/ha,USDA/PSD
+EUA,EUA,Milho,2012,7.727,t/ha,USDA/PSD
+EUA,EUA,Milho,2013,9.926,t/ha,USDA/PSD
+EUA,EUA,Milho,2014,10.733,t/ha,USDA/PSD
+EUA,EUA,Milho,2015,10.572,t/ha,USDA/PSD
+EUA,EUA,Milho,2016,10.96,t/ha,USDA/PSD
+EUA,EUA,Milho,2017,11.084,t/ha,USDA/PSD
+EUA,EUA,Milho,2018,11.075,t/ha,USDA/PSD
+EUA,EUA,Milho,2019,10.515,t/ha,USDA/PSD
+EUA,EUA,Milho,2020,10.761,t/ha,USDA/PSD
+EUA,EUA,Milho,2021,11.091,t/ha,USDA/PSD
+EUA,EUA,Milho,2022,10.886,t/ha,USDA/PSD
+EUA,EUA,Milho,2023,11.131,t/ha,USDA/PSD
+EUA,EUA,Milho,2024,11.255,t/ha,USDA/PSD
+EUA,EUA,Milho,2025,11.707,t/ha,USDA/PSD
+EUA,EUA,Milho,2026,11.271,t/ha,USDA/PSD
+EUA,EUA,Trigo,2008,3.015,t/ha,USDA/PSD
+EUA,EUA,Trigo,2009,2.981,t/ha,USDA/PSD
+EUA,EUA,Trigo,2010,3.103,t/ha,USDA/PSD
+EUA,EUA,Trigo,2011,2.934,t/ha,USDA/PSD
+EUA,EUA,Trigo,2012,3.107,t/ha,USDA/PSD
+EUA,EUA,Trigo,2013,3.167,t/ha,USDA/PSD
+EUA,EUA,Trigo,2014,2.938,t/ha,USDA/PSD
+EUA,EUA,Trigo,2015,2.93,t/ha,USDA/PSD
+EUA,EUA,Trigo,2016,3.541,t/ha,USDA/PSD
+EUA,EUA,Trigo,2017,3.118,t/ha,USDA/PSD
+EUA,EUA,Trigo,2018,3.2,t/ha,USDA/PSD
+EUA,EUA,Trigo,2019,3.475,t/ha,USDA/PSD
+EUA,EUA,Trigo,2020,3.343,t/ha,USDA/PSD
+EUA,EUA,Trigo,2021,2.981,t/ha,USDA/PSD
+EUA,EUA,Trigo,2022,3.127,t/ha,USDA/PSD
+EUA,EUA,Trigo,2023,3.272,t/ha,USDA/PSD
+EUA,EUA,Trigo,2024,3.445,t/ha,USDA/PSD
+EUA,EUA,Trigo,2025,3.582,t/ha,USDA/PSD
+EUA,EUA,Trigo,2026,3.234,t/ha,USDA/PSD
+EUA,EUA,Algodão,2008,912.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2009,870.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2010,910.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2011,886.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2012,999.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2013,921.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2014,939.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2015,859.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2016,972.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2017,1014.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2018,990.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2019,932.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2020,957.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2021,919.0,t/ha,USDA/PSD
+EUA,EUA,Algodão,2022,1068.0,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2009,2.0,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2010,2.93,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2011,2.678,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2012,2.281,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2013,2.496,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2014,2.774,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2015,3.176,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2016,3.039,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2017,3.173,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2018,2.319,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2019,3.331,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2020,2.922,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2021,2.805,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2022,2.761,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2023,1.736,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2024,2.945,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2025,2.928,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2026,3.071,t/ha,USDA/PSD
+Argentina,Argentina,Soja,2027,2.924,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2009,6.2,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2010,8.333,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2011,6.72,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2012,5.833,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2013,7.312,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2014,7.506,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2015,8.065,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2016,8.127,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2017,8.009,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2018,6.006,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2019,8.308,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2020,8.146,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2021,7.925,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2022,6.989,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2023,5.139,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2024,6.68,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2025,7.179,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2026,7.805,t/ha,USDA/PSD
+Argentina,Argentina,Milho,2027,7.037,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2008,2.095,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2009,3.0,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2010,3.55,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2011,2.998,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2012,2.583,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2013,3.0,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2014,2.81,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2015,2.864,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2016,3.309,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2017,3.19,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2018,3.223,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2019,2.935,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2020,2.758,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2021,3.382,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2022,2.282,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2023,2.843,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2024,2.919,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2025,4.106,t/ha,USDA/PSD
+Argentina,Argentina,Trigo,2026,3.594,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2008,1.946,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2009,1.979,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2010,1.865,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2011,1.925,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2012,1.565,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2013,2.253,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2014,1.955,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2015,2.197,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2016,2.372,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2017,2.314,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2018,2.272,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2019,2.351,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2020,2.341,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2021,1.593,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2022,2.193,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2023,2.198,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2024,2.175,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2025,2.553,t/ha,USDA/PSD
+Canadá,Canadá,Canola,2026,2.394,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2008,2.857,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2009,2.79,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2010,2.809,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2011,2.957,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2012,2.874,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2013,3.598,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2014,3.082,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2015,2.893,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2016,3.581,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2017,3.382,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2018,3.274,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2019,3.383,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2020,3.537,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2021,2.437,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2022,3.45,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2023,3.12,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2024,3.374,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2025,3.821,t/ha,USDA/PSD
+Canadá,Canadá,Trigo,2026,3.614,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2008,2.792,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2009,2.536,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2010,2.954,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2011,2.874,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2012,3.001,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2013,2.872,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2014,2.678,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2015,2.891,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2016,2.956,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2017,2.629,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2018,2.92,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2019,2.706,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2020,3.116,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2021,2.992,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2022,3.089,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2023,3.111,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2024,3.375,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2025,2.981,t/ha,USDA/PSD
+Canadá,Canadá,Soja,2026,3.25,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2008,9.073,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2009,8.394,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2010,9.751,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2011,8.93,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2012,9.159,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2013,9.543,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2014,9.292,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2015,10.209,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2016,9.822,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2017,10.026,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2018,9.703,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2019,9.238,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2020,9.633,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2021,9.994,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2022,10.069,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2023,10.152,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2024,10.59,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2025,10.183,t/ha,USDA/PSD
+Canadá,Canadá,Milho,2026,10.701,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2009,1.444,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2010,2.411,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2011,2.483,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2012,1.556,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2013,2.627,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2014,2.531,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2015,2.55,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2016,2.769,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2017,2.9,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2018,2.796,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2019,2.367,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2020,3.16,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2021,2.927,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2022,1.224,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2023,2.808,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2024,2.933,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2025,2.72,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2026,3.184,t/ha,USDA/PSD
+Paraguai,Paraguai,Soja,2027,2.921,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2009,3.379,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2010,4.747,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2011,4.242,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2012,3.952,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2013,4.0,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2014,4.952,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2015,4.762,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2016,4.495,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2017,5.467,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2018,4.973,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2019,5.65,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2020,5.294,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2021,4.118,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2022,5.818,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2023,6.0,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2024,4.933,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2025,7.429,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2026,6.15,t/ha,USDA/PSD
+Paraguai,Paraguai,Milho,2027,6.111,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2009,1.8,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2010,2.104,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2011,1.788,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2012,2.39,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2013,2.634,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2014,2.393,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2015,2.331,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2016,1.937,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2017,2.95,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2018,1.214,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2019,2.928,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2020,2.171,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2021,1.88,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2022,2.801,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2023,0.753,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2024,2.508,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2025,3.122,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2026,1.615,t/ha,USDA/PSD
+Uruguai,Uruguai,Soja,2027,2.385,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2008,5.662,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2009,5.374,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2010,5.253,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2011,5.349,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2012,5.158,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2013,5.586,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2014,5.867,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2015,5.982,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2016,5.155,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2017,5.609,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2018,5.179,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2019,5.697,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2020,5.515,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2021,5.7,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2022,5.504,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2023,5.566,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2024,5.33,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2025,6.059,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Trigo,2026,5.617,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2008,7.05,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2009,6.867,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2010,6.971,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2011,7.46,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2012,6.044,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2013,6.662,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2014,7.925,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2015,6.35,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2016,7.235,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2017,7.518,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2018,7.777,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2019,7.498,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2020,7.298,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2021,7.768,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2022,5.918,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2023,7.479,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2024,6.928,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2025,6.947,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Milho,2026,6.454,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2008,3.072,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2009,3.305,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2010,2.968,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2011,2.851,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2012,3.091,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2013,3.148,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2014,3.644,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2015,3.381,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2016,3.141,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2017,3.21,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2018,2.797,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2019,3.011,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2020,3.147,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2021,3.236,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2022,3.311,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2023,3.263,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2024,2.981,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2025,3.365,t/ha,USDA/PSD
+União Europeia,UE (FR+DE+RO+PL),Canola,2026,3.11,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2008,4.691,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2009,5.02,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2010,4.501,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2011,6.444,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2012,4.788,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2013,6.404,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2014,6.151,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2015,5.712,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2016,6.598,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2017,5.44,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2018,7.84,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2019,7.19,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2020,5.616,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2021,7.679,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2022,6.667,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2023,7.738,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2024,6.537,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2025,7.023,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Milho,2026,7.146,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2008,3.67,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2009,3.09,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2010,2.68,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2011,3.353,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2012,2.8,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2013,3.393,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2014,3.929,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2015,3.833,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2016,4.146,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2017,4.062,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2018,3.73,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2019,4.155,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2020,3.713,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2021,4.455,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2022,3.839,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2023,4.591,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2024,4.5,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2025,4.266,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Trigo,2026,4.818,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Girassol,2008,1.556,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Girassol,2009,1.52,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Girassol,2010,1.5,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Girassol,2011,1.815,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Girassol,2012,1.636,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Girassol,2013,2.189,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Girassol,2014,1.925,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Girassol,2015,2.164,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Girassol,2016,2.235,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2008,1.511,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2009,1.676,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2010,1.62,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2011,2.04,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2012,1.708,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2013,2.053,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2014,2.167,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2015,1.84,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2016,2.307,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2017,1.973,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2018,2.576,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2019,2.292,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2020,2.055,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2021,2.639,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2022,2.253,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2023,2.6,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2024,2.4,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2025,2.391,t/ha,USDA/PSD
+Ucrânia,Ucrânia,Soja,2026,2.25,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2008,1.583,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2009,1.573,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2010,2.03,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2011,2.151,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2012,1.761,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2013,2.006,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2014,1.917,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2015,1.974,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2016,2.61,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2017,1.918,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2018,1.692,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2019,1.468,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2020,2.525,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2021,2.847,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2022,3.108,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2023,2.098,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2024,2.612,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2025,2.899,t/ha,USDA/PSD
+Austrália,Austrália,Trigo,2026,2.954,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2008,1.089,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2009,1.125,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2010,1.135,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2011,1.393,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2012,1.266,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2013,1.408,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2014,1.222,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2015,1.327,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2016,1.609,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2017,1.228,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2018,1.116,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2019,1.13,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2020,1.819,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2021,2.099,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2022,2.164,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2023,1.725,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2024,1.86,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2025,2.075,t/ha,USDA/PSD
+Austrália,Austrália,Canola,2026,2.211,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2009,2012.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2010,1932.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2011,1577.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2012,1828.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2013,2251.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2014,2047.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2015,2443.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2016,1989.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2017,1520.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2018,1972.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2019,1261.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2020,2268.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2021,2217.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2022,2006.0,t/ha,USDA/PSD
+Austrália,Austrália,Algodão,2023,1943.0,t/ha,USDA/PSD
